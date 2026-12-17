@@ -61,3 +61,5 @@ enregistrement: Go to the recording
 voir_sur: "Watch the video on {{ . }}"
 affiche: Poster
 affiche_agrandir: Enlarge the poster
+visuel: Event image
+visuel_agrandir: Enlarge the image

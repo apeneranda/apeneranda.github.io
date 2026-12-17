@@ -138,6 +138,9 @@ Chaque intervention est une entrée introduite par un tiret :
   `integration: https://…` : c'est l'adresse qui suit `src=` dans le code proposé par le
   site d'origine (bouton « Intégrer » ou « Partager »). Si ce code contient un instant de
   départ (`?t=6780`), le garder dans l'adresse et le reporter dans `debut: 6780`.
+- **Intervention non filmée** : ne mettre ni `youtube` ni `url`. La `vignette` (16:9) s'affiche
+  alors comme visuel de l'événement, sans bouton de lecture, et s'agrandit au clic ; la page de
+  l'événement se met dans `liens`.
 - `vignette` et `affiche` : déposer les images dans `assets/img/` (**Add file → Upload
   files**), puis indiquer leur nom précédé de `img/`. La vignette est recadrée en 16:9 ;
   l'affiche garde ses proportions et s'agrandit au clic. Elle n'apparaît que sur la page
