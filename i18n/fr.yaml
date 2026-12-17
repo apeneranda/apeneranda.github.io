@@ -63,3 +63,5 @@ enregistrement: Accéder à l'enregistrement
 voir_sur: "Voir la vidéo sur {{ . }}"
 affiche: Affiche
 affiche_agrandir: Agrandir l'affiche
+visuel: Visuel
+visuel_agrandir: Agrandir le visuel

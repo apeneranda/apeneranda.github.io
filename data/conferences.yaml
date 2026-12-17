@@ -11,12 +11,30 @@
 #               indiquer alors « hebergeur » dans les blocs fr et en (« Voir la vidéo sur … »)
 #   integration : adresse du lecteur d'un autre hébergeur, c'est-à-dire ce qui suit « src= » dans le code
 #               d'intégration du site (bouton « Intégrer » ou « Partager ») — en complément de « url »
-#   vignette  : image 16:9 affichée avant la lecture, déposée dans assets/img/ — facultative avec « url »
+#   vignette  : image 16:9 affichée avant la lecture, déposée dans assets/img/ — facultative avec « url » ;
+#               sans « youtube » ni « url » (intervention non filmée), elle sert de visuel, agrandi au clic
 #   affiche   : affiche ou image du colloque, déposée dans assets/img/ — facultatif
 #   liens     : liens complémentaires (programme, page du colloque, affiche en PDF…) : pour chacun,
 #               « url » puis le libellé dans chaque langue (« fr », « en ») — facultatif
 #   accueil   : true pour afficher aussi l'intervention sur la page d'accueil — facultatif
 #   fr / en   : evenement, lieu (facultatif), titre, description dans chaque langue
+
+- date: 2026-12-09
+  vignette: img/ifg-2026.jpg
+  liens:
+    - url: https://institutfrancais-gabon.com/evenements/debat-didees-letat-face-a-lia-quelle-transformation-numerique-des-services-publics/
+      fr: "Présentation de la conférence sur le site de l'Institut français du Gabon"
+      en: "Event page on the Institut français du Gabon website (in French)"
+  fr:
+    evenement: "Débat d'idées de l'Institut français du Gabon"
+    lieu: "Le Lab, Institut français du Gabon, Libreville"
+    titre: "L'État face à l'IA : quelle transformation numérique des services publics ?"
+    description: "Conférence-débat sur les stratégies publiques possibles face à la numérisation des administrations, de l'Europe à l'Afrique, à l'heure où les entreprises américaines investissent massivement dans les data centers et la puissance de calcul : dépendance technologique, opacité des algorithmes, protection des données et maîtrise des outils."
+  en:
+    evenement: "Débat d'idées (Ideas Debate) at the Institut français du Gabon"
+    lieu: "Le Lab, Institut français du Gabon, Libreville"
+    titre: "L'État face à l'IA : quelle transformation numérique des services publics ? [The State and AI: What Digital Transformation for Public Services?]"
+    description: "A talk and debate on the public strategies available as administrations go digital, from Europe to Africa, while American companies invest massively in data centres and computing power: technological dependence, algorithmic opacity, data protection and control over digital tools. In French."
 
 - date: 2026-11-14
   youtube: xV4M7LzXj3U
