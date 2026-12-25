@@ -25,7 +25,7 @@ Other teaching: Smart Cities and E-Democracy, French National Academy for Fire O
 
 ## PhD Examination Committees
 
-- 2026 — Dany Mounguengui, Saint-Exupéry Franco-Gabonese University (examiner, defence on 7 December 2026)
+- 2026 — Dany Mounguengui, Saint-Exupéry Franco-Gabonese University (examiner, thesis defended on 7 December 2026)
 - 2025 — Faustin Agenocan, Catholic Institute of Toulouse
 - 2022 — Amine Belemlih, Executive PhD, Paris-Dauphine University (chair of the committee)
 - 2017 — Morris Zombo, Aix-Marseille University

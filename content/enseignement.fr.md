@@ -23,7 +23,7 @@ Autres interventions : Smart cities et e-democracy, École nationale supérieure
 
 ## Jurys de thèse
 
-- 2026 — Dany Mounguengui, Université franco-gabonaise Saint-Exupéry (examinateur, soutenance le 7 décembre 2026)
+- 2026 — Dany Mounguengui, Université franco-gabonaise Saint-Exupéry (examinateur, thèse soutenue le 7 décembre 2026)
 - 2025 — Faustin Agenocan, Institut catholique de Toulouse
 - 2022 — Amine Belemlih, Executive PhD, Université Paris-Dauphine (président du jury)
 - 2017 — Morris Zombo, Aix-Marseille Université
